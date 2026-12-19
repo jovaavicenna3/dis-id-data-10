@@ -1,0 +1,78 @@
+{
+  "title": "Aladdin (2019)",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Aladdin (2019).mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesia_cc",
+      "lang": "id",
+      "label": "Indonesia (CC)",
+      "file": "subs/indonesia_cc.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1560,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 2429,
+      "default": false
+    },
+    {
+      "id": "japanese",
+      "lang": "ja",
+      "label": "Japanese",
+      "file": "subs/japanese.vtt",
+      "sourceFile": "internal#s:3 (mov_text)",
+      "cues": 1661,
+      "default": false
+    },
+    {
+      "id": "chinese",
+      "lang": "zh",
+      "label": "Chinese",
+      "file": "subs/chinese.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 2017,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt6139732",
+  "createdAt": "2026-12-19T11:43:13Z",
+  "imdbId": "tt6139732",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    },
+    {
+      "id": "audio_zh",
+      "lang": "zh",
+      "label": "Mandarin",
+      "default": false,
+      "uri": "audio_zh/index.m3u8"
+    }
+  ]
+}
